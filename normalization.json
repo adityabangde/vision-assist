@@ -1,0 +1,26 @@
+{
+  "mean": [
+    16441.41015625,
+    5133.15283203125
+  ],
+  "std": [
+    14447.869140625,
+    4159.74072265625
+  ],
+  "channels": [
+    "AccMag_HP",
+    "GyroMag"
+  ],
+  "fs": 200,
+  "win_size": 200,
+  "stride": 100,
+  "classes": [
+    "carpet",
+    "wooden",
+    "wet_indoor_concrete",
+    "indoor_concrete",
+    "sidewalk_concrete",
+    "tiled_floor",
+    "ideal"
+  ]
+}

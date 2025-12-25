@@ -1,0 +1,32 @@
+PERFORMANCE METRICS REPORT
+============================================================
+
+RGB Camera FPS:
+  Current: 29.09
+  Average: 28.09
+  Min:     21.19
+  Max:     33.24
+
+Depth Camera FPS:
+  Current: 27.40
+  Average: 28.03
+  Min:     22.54
+  Max:     32.54
+
+TPU Inference Latency:
+  Current: 136.77 ms
+  Average: 147.31 ms
+  Min:     136.77 ms
+  Max:     168.55 ms
+
+Obstacle Detection Latency:
+  Current: 17.14 ms
+  Average: 12.63 ms
+  Min:     9.02 ms
+  Max:     17.28 ms
+
+Object Tracking & Fusion Latency:
+  Current: 0.00 ms
+  Average: 0.00 ms
+  Min:     0.00 ms
+  Max:     0.01 ms
